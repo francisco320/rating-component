@@ -1,0 +1,122 @@
+:root {
+  /* Primary */
+  --orange-500: hsl(25, 97%, 53%);
+
+  /* Neutral */
+  --white: hsl(0, 100%, 100%);
+  --grey-500: hsl(217, 12%, 63%);
+  --grey-900: hsl(213, 19%, 18%);
+  --grey-950: hsl(216, 12%, 8%);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  text-decoration: none;
+}
+@font-face {
+  font-family: "Overpass";
+  src: url("Overpass/Overpass-VariableFont_wght.ttf");
+  font-display: swap;
+}
+
+body {
+  font-family: "Overpass";
+  background-color: var(--grey-950);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+main {
+  background: #1a2128;
+  width: 100%;
+  max-width: 20rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.3rem;
+}
+h2 {
+  color: var(--white);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.description {
+  color: var(--grey-500);
+  font-size: 13px;
+  font-weight: 400;
+  text-align: left;
+}
+.star {
+  background-color: var(--grey-900);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.rating-list {
+  display: flex;
+  justify-content: space-around;
+  width: 100%;
+  align-items: center;
+}
+
+.rating {
+  background-color: var(--grey-900);
+  color: var(--grey-500);
+  font-size: 13px;
+  font-weight: 700;
+  border-radius: 2rem;
+  border: none;
+  text-align: center;
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+.btn {
+  background-color: var(--orange-500);
+  color: var(--white);
+  font-size: 1rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 3px;
+  border: none;
+  border-radius: 1rem;
+  padding: 0.5rem 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn:hover {
+  background-color: var(--white);
+  color: var(--grey-950);
+}
+
+.rating:hover {
+  background-color: var(--orange-500);
+  color: var(--grey-950);
+}
+.rating:focus {
+  background-color: var(--white);
+}
+.rated {
+  background-color: var(--grey-900);
+  color: var(--orange-500);
+  font-size: 14px;
+  font-weight: 400;
+  width: fit-content;
+  padding: 0.5rem 0.7rem;
+  border-radius: 2rem;
+  margin: 0 auto;
+}
+.thank-you {
+  text-align: center;
+  font-size: 13px;
+  color: var(--grey-500);
+}
