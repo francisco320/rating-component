@@ -3,8 +3,8 @@
 Frontend project: interactive rating UI built con HTML, CSS y JavaScript.
 
 ## 🔗 Demo
-🎯 **Live Preview:** [https://your-demo-url.com ](https://francisco320.github.io/rating-component/) 
-(si no tienes demo, puedes subirlo a Vercel/Netlify/ GitHub Pages)
+🎯 **Live Preview:** [Demo ](https://francisco320.github.io/rating-component/) 
+
 
 ---
 
